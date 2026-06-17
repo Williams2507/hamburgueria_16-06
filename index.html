@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brasa Burguer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#inicio" aria-label="Brasa Burguer">
+        <img src="assets/logo-brasa-burger.png" alt="Logo Brasa Burguer">
+        <div>
+          <strong>Brasa Burguer</strong>
+          <span>Hamburgueria artesanal</span>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="#inicio">Início</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <a class="top-action" href="#cardapio">Pedir agora</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="store">
+      <div class="store-cover">
+        <img src="assets/lanche.png" alt="Hambúrguer Brasa Burguer">
+      </div>
+
+      <div class="store-card">
+        <div class="store-logo">
+          <img src="assets/logo-brasa-burger.png" alt="Logo Brasa Burguer">
+        </div>
+
+        <div class="store-info">
+          <div class="status">Aberto agora</div>
+          <h1>Brasa Burguer</h1>
+          <p>Hambúrgueres artesanais na brasa, porções crocantes e bebidas geladas.</p>
+
+          <div class="store-meta">
+            <span>⭐ 4.9</span>
+            <span>🕒 35-50 min</span>
+            <span>🛵 R$ 5,00</span>
+            <span>📍 Aracaju-SE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div>🔥 Feito na brasa</div>
+      <div>🍔 Artesanal</div>
+      <div>🛵 Entrega rápida</div>
+      <div>💳 Peça online</div>
+    </section>
+
+    <section id="cardapio" class="menu-section">
+      <div class="section-head">
+        <div>
+          <span>Cardápio online</span>
+          <h2>Nosso cardápio</h2>
+        </div>
+      </div>
+
+      <div class="category-bar">
+        <button class="active">Todos</button>
+        <button>Lanches</button>
+        <button>Porções</button>
+        <button>Bebidas</button>
+        <button>Sobremesas</button>
+      </div>
+
+      <div class="products">
+        <article class="product">
+          <div class="product-img"><img src="assets/lanche.png" alt="X-Burger"></div>
+          <div class="product-content">
+            <div class="product-title">
+              <h3>X-Burger</h3>
+              <span>🔥</span>
+            </div>
+            <p>Pão, carne, queijo, alface, tomate e molho especial.</p>
+            <div class="product-bottom">
+              <strong>R$ 25,90</strong>
+              <button onclick="comprarProduto('X-Burger')">Adicionar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product featured">
+          <div class="badge">Mais vendido</div>
+          <div class="product-img"><img src="assets/lanche.png" alt="X-Bacon"></div>
+          <div class="product-content">
+            <div class="product-title">
+              <h3>X-Bacon</h3>
+              <span>🔥</span>
+            </div>
+            <p>Pão, carne, queijo, bacon, alface, tomate e maionese.</p>
+            <div class="product-bottom">
+              <strong>R$ 28,90</strong>
+              <button onclick="comprarProduto('X-Bacon')">Adicionar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product-img"><img src="assets/lanche.png" alt="X-Frango"></div>
+          <div class="product-content">
+            <div class="product-title">
+              <h3>X-Frango</h3>
+              <span>🍗</span>
+            </div>
+            <p>Pão, frango grelhado, queijo, alface, tomate e molho.</p>
+            <div class="product-bottom">
+              <strong>R$ 24,90</strong>
+              <button onclick="comprarProduto('X-Frango')">Adicionar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product-img"><img src="assets/lanche.png" alt="Batata com Cheddar e Bacon"></div>
+          <div class="product-content">
+            <div class="product-title">
+              <h3>Batata com Cheddar e Bacon</h3>
+              <span>🍟</span>
+            </div>
+            <p>Batata frita crocante com cheddar cremoso e bacon.</p>
+            <div class="product-bottom">
+              <strong>R$ 19,90</strong>
+              <button onclick="comprarProduto('Batata com Cheddar e Bacon')">Adicionar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product small-product">
+          <div class="product-img"><img src="assets/lanche.png" alt="Refrigerante Lata"></div>
+          <div class="product-content">
+            <div class="product-title">
+              <h3>Refrigerante Lata</h3>
+              <span>🥤</span>
+            </div>
+            <p>Coca-Cola, Guaraná, Fanta ou Sprite 350ml.</p>
+            <div class="product-bottom">
+              <strong>R$ 6,00</strong>
+              <button onclick="comprarProduto('Refrigerante Lata')">Adicionar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product small-product">
+          <div class="product-img"><img src="assets/lanche.png" alt="Brigadeiro no Copo"></div>
+          <div class="product-content">
+            <div class="product-title">
+              <h3>Brigadeiro no Copo</h3>
+              <span>🍫</span>
+            </div>
+            <p>Brigadeiro cremoso com granulado de chocolate.</p>
+            <div class="product-bottom">
+              <strong>R$ 8,90</strong>
+              <button onclick="comprarProduto('Brigadeiro no Copo')">Adicionar</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contato" class="footer">
+    <div>
+      <strong>Brasa Burguer</strong>
+      <p>Rua dos Lanches, 123 • Aracaju-SE</p>
+    </div>
+    <div>
+      <p>WhatsApp: (79) 99999-9999</p>
+      <p>Instagram: @brasaburguer</p>
+    </div>
+  </footer>
+
+  <a class="floating-whats" href="#contato" aria-label="WhatsApp">💬</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
